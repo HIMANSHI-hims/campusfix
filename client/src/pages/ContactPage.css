@@ -1,0 +1,34 @@
+.contact-page { max-width: 1000px; }
+.cp-header { margin-bottom: 28px; }
+.cp-header h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: 6px; }
+.cp-header p { color: var(--text2); font-size: 0.92rem; }
+
+.cp-body { display: grid; grid-template-columns: 320px 1fr; gap: 24px; align-items: start; }
+
+.cpi-cards { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+.cpi-card { display: flex; align-items: flex-start; gap: 14px; padding: 16px 18px; }
+.cpic-icon { font-size: 1.4rem; margin-top: 2px; }
+.cpic-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text3); font-weight: 700; margin-bottom: 2px; }
+.cpic-value { font-size: 0.9rem; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+.cpic-sub { font-size: 0.75rem; color: var(--text3); }
+
+.cpi-note { padding: 16px 18px; }
+.cpi-note h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 8px; }
+.cpi-note p { font-size: 0.82rem; color: var(--text2); line-height: 1.7; }
+.cpi-note strong { color: var(--red); }
+
+.cp-form h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 20px; }
+.cp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.cp-success {
+  text-align: center; padding: 60px 32px;
+  animation: fadeInUp 0.4s ease;
+}
+.cps-icon { font-size: 3rem; margin-bottom: 16px; }
+.cp-success h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 10px; }
+.cp-success p { color: var(--text2); margin-bottom: 28px; line-height: 1.7; font-size: 0.9rem; }
+
+@media (max-width: 768px) {
+  .cp-body { grid-template-columns: 1fr; }
+  .cp-row { grid-template-columns: 1fr; }
+}
