@@ -1,4 +1,4 @@
-# ⚡ CampusFix — College Civic Issue Tracker
+# ⚡ CampusPulse — College Civic Issue Tracker
 
 A full-stack civic issue tracking platform for college campuses. Students and staff can report, track, and monitor campus maintenance issues in real time. Admins get a powerful control center.
 
